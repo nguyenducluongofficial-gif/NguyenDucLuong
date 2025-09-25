@@ -1,0 +1,12 @@
+C:\Users\verte\OneDrive\Tài liệu\NguyenDucLuong\QuanLyTruonghoc\bin\Debug\QuanLyTruonghoc.exe.config
+C:\Users\verte\OneDrive\Tài liệu\NguyenDucLuong\QuanLyTruonghoc\bin\Debug\QuanLyTruonghoc.exe
+C:\Users\verte\OneDrive\Tài liệu\NguyenDucLuong\QuanLyTruonghoc\bin\Debug\QuanLyTruonghoc.pdb
+C:\Users\verte\OneDrive\Tài liệu\NguyenDucLuong\QuanLyTruonghoc\bin\Debug\QuanLyTruonghoc.xml
+C:\Users\verte\OneDrive\Tài liệu\NguyenDucLuong\QuanLyTruonghoc\obj\Debug\QuanLyTruonghoc.vbproj.AssemblyReference.cache
+C:\Users\verte\OneDrive\Tài liệu\NguyenDucLuong\QuanLyTruonghoc\obj\Debug\QuanLyTruonghoc.Form1.resources
+C:\Users\verte\OneDrive\Tài liệu\NguyenDucLuong\QuanLyTruonghoc\obj\Debug\QuanLyTruonghoc.Resources.resources
+C:\Users\verte\OneDrive\Tài liệu\NguyenDucLuong\QuanLyTruonghoc\obj\Debug\QuanLyTruonghoc.vbproj.GenerateResource.cache
+C:\Users\verte\OneDrive\Tài liệu\NguyenDucLuong\QuanLyTruonghoc\obj\Debug\QuanLyTruonghoc.vbproj.CoreCompileInputs.cache
+C:\Users\verte\OneDrive\Tài liệu\NguyenDucLuong\QuanLyTruonghoc\obj\Debug\QuanLyTruonghoc.exe
+C:\Users\verte\OneDrive\Tài liệu\NguyenDucLuong\QuanLyTruonghoc\obj\Debug\QuanLyTruonghoc.xml
+C:\Users\verte\OneDrive\Tài liệu\NguyenDucLuong\QuanLyTruonghoc\obj\Debug\QuanLyTruonghoc.pdb
